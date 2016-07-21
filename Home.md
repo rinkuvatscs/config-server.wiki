@@ -2,7 +2,7 @@ Hi folks ,
 
 Please find below steps for configuring ConfigServer in your local system :
 
-1)	Create a gradle or maven project for storing properties(*.properties or *.yml) file like esp-properties .
+1)	Create a gradle or maven project for storing properties(*.properties or *.yml) .
 2)	Create a gradle or maven project i.e ConfigServer :
 i)	Add these dependencies into build.gradle or pom.xml
                                                 compile("org.springframework.cloud:spring-cloud-config-server:1.0.2.RELEASE")
